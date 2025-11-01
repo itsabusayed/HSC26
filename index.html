@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HSC 2026 সাজেশন — গোছানো গাইড</title>
+  <style>
+    :root{
+      --bg:#f7f9fb;--card:#ffffff;--muted:#6b7280;--accent:#0b84ff;--accent-2:#06b6d4;
+      --radius:14px;--maxw:980px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Ui-sans-serif,system-ui,-apple-system,'Noto Sans Bengali',"Helvetica",Arial;line-height:1.6;margin:0;background:linear-gradient(180deg,#f3f7fb 0%,var(--bg) 100%);color:#0f172a}
+    .wrap{max-width:var(--maxw);margin:28px auto;padding:20px}
+    header{display:flex;gap:16px;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+    h1{margin:0;font-size:20px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+
+    .controls{display:flex;gap:8px;align-items:center}
+    .btn{background:var(--accent);color:#fff;padding:8px 12px;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+    .btn.secondary{background:#e6eefc;color:var(--accent)}
+
+    main{margin-top:18px}
+    .card{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(12,23,40,0.06)}
+    .toc{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+    .chip{background:#f1f5f9;padding:8px 10px;border-radius:999px;color:var(--muted);font-weight:600;cursor:pointer}
+
+    section.subject{margin-top:14px}
+    section h2{font-size:18px;margin:0 0 8px}
+    .meta{color:var(--muted);font-size:13px;margin-bottom:10px}
+
+    .content p{margin:8px 0}
+    ol,ul{padding-left:20px}
+
+    .collapse{background:#fbfdff;border-radius:12px;padding:12px;margin:8px 0}
+    .collapse summary{font-weight:700;cursor:pointer}
+
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* responsive */
+    @media (max-width:600px){.brand h1{font-size:16px}.logo{width:48px;height:48px}}
+
+    /* small search */
+    .searchbar{display:flex;gap:8px}
+    .search{padding:10px;border-radius:10px;border:1px solid #e6eefc;min-width:180px}
+
+    /* citation badge */
+    .cite{display:inline-block;background:#fff5d6;color:#7a4f01;padding:3px 8px;border-radius:999px;font-size:12px;margin-left:8px;border:1px solid #f2e3b6}
+
+    /* print-friendly */
+    @media print{body{background:white}header .controls, .chip, .searchbar{display:none} .wrap{margin:0;padding:0}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">H26</div>
+        <div>
+          <h1>HSC 2026 — গোছানো সাজেশন</h1>
+          <p class="lead">২০১৫–২০২৫ বোর্ড প্রশ্ন বিশ্লেষণ থেকে সংকলিত — প্রস্তুতির সহজ গাইড</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="searchbar">
+          <input id="q" class="search" placeholder="খুঁজুন: শব্দ/বিষয় লিখুন" />
+          <button class="btn secondary" id="clear">রিসেট</button>
+        </div>
+        <button class="btn" id="printBtn">প্রিন্ট/ডাউনলোড</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <div>
+            <strong>README:</strong>
+            <span class="meta">নীচের প্রতিটি অংশ ক্লিক করে খুলবে — প্রয়োজনীয় অংশ কপি করে বা প্রিন্ট করে নাও।</span>
+          </div>
+          <div class="toc" id="toc">
+            <div class="chip" data-to="#economics">অর্থনীতি</div>
+            <div class="chip" data-to="#bom">বিজনেস অর্গ্যানাইজেশন</div>
+            <div class="chip" data-to="#acc">হিসাববিজ্ঞান</div>
+            <div class="chip" data-to="#bn">বাংলা</div>
+            <div class="chip" data-to="#en">ইংরেজি</div>
+            <div class="chip" data-to="#fbi">ফিন্যান্স/ব্যাংকিং/বিমা</div>
+          </div>
+        </div>
+
+        <div class="content">
+
+          <!-- Full content sections (kept close to provided text) -->
+
+          <section id="overview" class="subject">
+            <h2>সারসংক্ষেপ</h2>
+            <p>অবশ্যই! আপনার দেওয়া গুগল ডক ফাইলটি আমি দেখেছি। এটি এইচএসসি ২০২৬ পরীক্ষার্থীদের জন্য খুবই গোছানো এবং দরকারী একটি সাজেশন।</p>
+            <p>আমি লেখাগুলোকে একটু সহজ, সাবলীল ও উৎসাহব্যঞ্জক করে গুছিয়ে দিচ্ছি, যাতে শিক্ষার্থীদের পড়তে ও বুঝতে সুবিধা হয়। দেখুন তো এভাবে ভালো লাগছে কিনা:</p>
+            <hr />
+            <h3>HSC 2026 পরীক্ষার সহজ সাজেশন: যেভাবে প্রস্তুতি নেবেন</h3>
+            <p>সামনেই এইচএসসি পরীক্ষা, তাই প্রস্তুতিটাও হওয়া চাই গোছানো। তোমাদের সুবিধার জন্য আমরা ২০১৫ থেকে ২০২৫ সাল পর্যন্ত বোর্ড প্রশ্ন বিশ্লেষণ করে এই সাজেশনটি তৈরি করেছি। এখানে প্রতিটি বিষয়ের সবচেয়ে গুরুত্বপূর্ণ অধ্যায়গুলো তুলে ধরা হলো, যা তোমাদের প্রস্তুতিকে আরও সহজ করে দেবে। <span class="cite">cite: 1</span></p>
+          </section>
+
+          <section id="economics" class="subject">
+            <h2>অর্থনীতি (Economics)</h2>
+
+            <details class="collapse">
+              <summary>১ম পত্র — গুরুত্বপূর্ণ নির্দেশনা</summary>
+              <div style="margin-top:8px">
+                <p>চিন্তার কিছু নেই! অর্থনীতি ১ম পত্রে ভালো করতে হলে তোমরা <strong>১ম, ২য়, ৩য়, ৪র্থ, ৫ম, ৮ম ও ৯ম</strong>—এই সাতটি অধ্যায়ের ওপর বিশেষ জোর দাও। এগুলো ঠিকমতো শেষ করতে পারলে দেখবে কমপক্ষে ৭টি প্রশ্ন সহজেই কমন পেয়ে গেছো! <span class="cite">cite: 1</span></p>
+                <p>আপাতত ৬, ৭ ও ১০ নম্বর অধ্যায়গুলো বাদ রাখতে পারো। <span class="cite">cite: 1</span></p>
+              </div>
+            </details>
+
+            <details class="collapse">
+              <summary>২য় পত্র — গুরুত্বপূর্ণ নির্দেশনা</summary>
+              <div style="margin-top:8px">
+                <p>একইভাবে, ২য় পত্রে <strong>১ম, ২য়, ৩য়, ৪র্থ, ৫ম, ৭ম ও ৮ম অধ্যায়</strong> (অর্থাৎ, ১ থেকে ৮ এর মধ্যে শুধু ৬ নম্বর বাদে) ভালো করে পড়ো। এখান থেকেই ৭টি প্রশ্ন কমন পাওয়ার সবথেকে বেশি সম্ভাবনা আছে। <span class="cite">cite: 1</span></p>
+                <p>৬ নম্বর অধ্যায়টি (অর্থায়ন) যেহেতু অনেক বছর ধরেই প্রশ্নে কম আসছে, তাই এটা আপাতত এড়িয়ে যেতে পারো। <span class="cite">cite: 1</span></p>
+              </div>
+            </details>
+
+          </section>
+
+          <section id="bom" class="subject">
+            <h2>ব্যবসায় সংগঠন ও ব্যবস্থাপনা (Business Organization & Management)</h2>
+
+            <details class="collapse">
+              <summary>১ম পত্র</summary>
+              <div style="margin-top:8px">
+                <p>এই বিষয়ে সহজে ৭টি প্রশ্ন কমন পেতে হলে <strong>১ম, ৩য়, ৪র্থ, ৫ম, ৬ষ্ঠ, ৭ম, ৮ম, এবং ১০ম (অথবা ১১শ)</strong> অধ্যায়গুলো শেষ করে ফেলো। তোমাদের জন্য ২ নম্বর অধ্যায়টি (ব্যবসায় পরিবেশ) বাদ রাখা হয়েছে। <span class="cite">cite: 1</span></p>
+                <p>(একটি বিষয় খেয়াল রেখো, এই সাজেশনটি কিন্তু ২০১৫ সাল পর্যন্ত বোর্ড প্রশ্ন বিশ্লেষণ করে তৈরি, কারণ মাঝের বছরগুলোতে সংক্ষিপ্ত সিলেবাস ছিল।)</p>
+              </div>
+            </details>
+
+            <details class="collapse">
+              <summary>২য় পত্র</summary>
+              <div style="margin-top:8px">
+                <p>২য় পত্রের জন্য <strong>১ম, ২য়, ৩য়, ৫ম, ৬ষ্ঠ, ৭ম ও ৮ম</strong> অধ্যায়গুলো খুব গুরুত্বপূর্ণ। এই ৭টি অধ্যায় পড়লেই ৭টি প্রশ্ন কমন পাওয়া সম্ভব। ৪ নম্বর অধ্যায়টি (সংঘটিতকরণ) তুলনামূলকভাবে কম গুরুত্বপূর্ণ হওয়ায় সেটা বাদ রাখতে পারো। <span class="cite">cite: 1</span></p>
+              </div>
+            </details>
+
+          </section>
+
+          <section id="acc" class="subject">
+            <h2>হিসাববিজ্ঞান (Accounting)</h2>
+
+            <details class="collapse">
+              <summary>১ম পত্র — কৌশল</summary>
+              <div style="margin-top:8px">
+                <p><strong>আবশ্যক:</strong> ৯ম অধ্যায় (আর্থিক বিবরণী) তোমাদের করতেই হবে, কারণ এখান থেকে ২টি প্রশ্নের উত্তর দেওয়া বাধ্যতামূলক। <span class="cite">cite: 1</span></p>
+                <p><strong>সর্বাধিক গুরুত্বপূর্ণ:</strong> এর সাথে <strong>১ম, ২য়, ৩য়, ও ৪র্থ অধ্যায়</strong> পড়লে আরও কমপক্ষে ৪টি প্রশ্ন কমন পাবে।</p>
+                <p><strong>অতিরিক্ত:</strong> সব মিলিয়ে ৭টি প্রশ্নের উত্তর নিশ্চিত করতে <strong>৭ম অধ্যায় (কার্যপত্র)</strong> অথবা <strong>৮ম অধ্যায়</strong>—এই দুটির মধ্যে যে কোনো ১টি অতিরিক্ত পড়ে রাখো। <span class="cite">cite: 1</span></p>
+              </div>
+            </details>
+
+            <details class="collapse">
+              <summary>২য় পত্র — কৌশল</summary>
+              <div style="margin-top:8px">
+                <p><strong>আবশ্যক:</strong> ৫ম অধ্যায় (যৌথ মূলধনী কোম্পানির আর্থিক বিবরণী) থেকে ২টি প্রশ্নের উত্তর করা বাধ্যতামূলক, তাই এটি অবশ্যই পড়বে। <span class="cite">cite: 1</span></p>
+                <p><strong>সর্বাধিক গুরুত্বপূর্ণ:</strong> বাকি প্রশ্নগুলোর জন্য <strong>১ম, ২য়, ৪র্থ, ৭ম, ও ৮ম অধ্যায়</strong> সবচেয়ে বেশি গুরুত্বপূর্ণ। <span class="cite">cite: 1</span></p>
+              </div>
+            </details>
+
+          </section>
+
+          <section id="bn" class="subject">
+            <h2>বাংলা ও ইংরেজি: গুরুত্বপূর্ণ টপিক ও প্রস্তুতি</h2>
+
+            <details class="collapse">
+              <summary>বাংলা ১ম পত্র</summary>
+              <div style="margin-top:8px">
+                <p>বাংলা ১ম পত্রে কিন্তু পূর্ণাঙ্গ সিলেবাসেই পরীক্ষা হবে। তোমাদের মোট ৭টি সৃজনশীলের উত্তর দিতে হবে। প্রশ্নগুলো আসবে গদ্য, পদ্য, উপন্যাস ও নাটক থেকে। <span class="cite">cite: 1</span></p>
+                <ul>
+                  <li>গদ্য থেকে ৪টি প্রশ্ন আসবে, ২টি উত্তর দিতেই হবে। <span class="cite">cite: 1</span></li>
+                  <li>পদ্য থেকে ৩টি প্রশ্ন আসবে, ২টি উত্তর দিতেই হবে। <span class="cite">cite: 1</span></li>
+                  <li>উপন্যাস (লালসালু) থেকে ২টি প্রশ্ন আসবে, ১টি উত্তর দিতেই হবে। <span class="cite">cite: 1</span></li>
+                  <li>নাটক (সিরাজউদ্দৌলা) থেকে ২টি প্রশ্ন আসবে, ১টি উত্তর দিতেই হবে। <span class="cite">cite: 1</span></li>
+                </ul>
+
+                <p>গুরুত্বপূর্ণ অধ্যায়সমূহ: গদ্য: অপরিচিতা, বিলাসী, জীবন বৃক্ষ, রেন কোড, নেকলেস। পদ্য: বিভীষণের প্রতি মেঘনাদ, সোনাতরি, বিদ্রোহী, প্রতিদান, ১৮ বছর বয়স। উপন্যাস ও নাটক: 'লালসালু' এবং 'সিরাজউদ্দৌলা'। <span class="cite">cite: 1</span></p>
+              </div>
+            </details>
+
+            <details class="collapse">
+              <summary>বাংলা ২য় পত্র</summary>
+              <div style="margin-top:8px">
+                <p>বাংলা ২য় পত্রে ব্যাকরণ (৩০) আর নির্মিতি (৭০) অংশ। ব্যাকরণে ভালো করতে হলে অবশ্যই নিয়মগুলো জানতে হবে। নির্মিতি অংশে নম্বর তোলা সহজ। পারিভাষিক শব্দ, দিনলিপি/প্রতিবেদন, আবেদনপত্র এবং সারাংশ/ভাব সম্প্রসারণ এর ফরম্যাটগুলো ভালো করে দেখে নিও। রচনার জন্য কৃষি কাজে বিজ্ঞান, কম্পিউটার, স্বদেশ প্রেম, পরিবেশ দূষণ, বা কৃত্রিম বুদ্ধিমত্তা—এই টপিকগুলো গুরুত্বপূর্ণ। <span class="cite">cite: 1</span></p>
+              </div>
+            </details>
+
+            <details class="collapse">
+              <summary>ইংরেজি ১ম পত্র</summary>
+              <div style="margin-top:8px">
+                <p>Reading Part (৬০ মার্ক): Unit 1 (L2, L4), Unit 2 (L2, L3), Unit 7 (L1, L3), Unit 8 (L1, L3) এই লেসনগুলো ভালোভাবে শেষ করো। Writing Part (৪০ মার্ক): প্যারাগ্রাফের জন্য Deforestation, Price High, Traffic Jam, Climate Change গুরুত্বপূর্ণ। <span class="cite">cite: 1</span></p>
+              </div>
+            </details>
+
+            <details class="collapse">
+              <summary>ইংরেজি ২য় পত্র</summary>
+              <div style="margin-top:8px">
+                <p>Grammar (৬০ মার্ক): গ্রামারে ভালো করার জন্য রুলস জানার কোনো বিকল্প নেই। Writing Part (৪০ মার্ক): ফরমাল লেটারের (Application) জন্য কলেজ হোস্টেল, ট্রান্সফার সার্টিফিকেট, বা কলেজ ক্যান্টিন সংক্রান্ত বিষয়গুলো দেখো। প্যারাগ্রাফের জন্য Drug Addiction, Road Accident, Female Education গুরুত্বপূর্ণ। <span class="cite">cite: 1</span></p>
+              </div>
+            </details>
+
+          </section>
+
+          <section id="fbi" class="subject">
+            <h2>ফিন্যান্স ব্যাংকিং ও বিমা (Finance, Banking & Insurance)</h2>
+
+            <details class="collapse">
+              <summary>১ম পত্র</summary>
+              <div style="margin-top:8px">
+                <p>ফিন্যান্স ১ম পত্রে মোট ৯টি অধ্যায় থেকে ১১টি প্রশ্ন আসবে, উত্তর দিতে হবে ৭টির। সহজে প্রস্তুতি নিতে <strong>টানা অধ্যায় ১, ২, ৩, ৪, ৫, ও ৬</strong> পড়ে ফেলো। এই ৬টি অধ্যায় পড়লেই ৮ সেটের মতো প্রশ্ন কমন পাওয়ার সম্ভাবনা আছে। <span class="cite">cite: 1</span></p>
+              </div>
+            </details>
+
+            <details class="collapse">
+              <summary>২য় পত্র</summary>
+              <div style="margin-top:8px">
+                <p>২য় পত্রের জন্য নির্দিষ্ট কোনো অধ্যায়ভিত্তিক প্যাটার্ন উল্লেখ করা হয়নি। তাই পুরো পাঠ্যপুস্তকটি ভালোভাবে পড়ার ওপর জোর দিতে হবে। <span class="cite">cite: 1</span></p>
+              </div>
+            </details>
+
+          </section>
+
+          <footer>
+            আশা করি, এভাবে গুছিয়ে দেওয়ায় তোমাদের প্রস্তুতি নিতে আরও সুবিধা হবে। শুভকামনা রইলো!
+          </footer>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    // small interactions: toc chips smooth scroll, search filter, print
+    document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+      const to = document.querySelector(c.dataset.to);
+      if(to) to.scrollIntoView({behavior:'smooth',block:'start'});
+    }));
+
+    document.getElementById('printBtn').addEventListener('click',()=>window.print());
+    document.getElementById('clear').addEventListener('click',()=>{document.getElementById('q').value=''; filter('');});
+
+    function filter(q){
+      q = q.trim().toLowerCase();
+      document.querySelectorAll('section.subject').forEach(s=>{
+        const text = s.innerText.toLowerCase();
+        if(!q) s.style.display='block'; else s.style.display = text.includes(q)?'block':'none';
+      });
+    }
+    document.getElementById('q').addEventListener('input',e=>filter(e.target.value));
+
+    // keyboard: press / to focus search
+    document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();document.getElementById('q').focus();}});
+  </script>
+</body>
+</html>
